@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFlow | Technician Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <a href="index.html" class="logo">campusflow<span>.</span></a>
+
+        <p class="sidebar-label">TECHNICIAN MENU</p>
+
+        <nav>
+            <a href="#overview" class="nav-link active">🏠 Overview</a>
+            <a href="#work-orders" class="nav-link">🔧 Work Orders</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <span>🛠️</span>
+                <h4>Technician Portal</h4>
+                <p>Keep classrooms running smoothly.</p>
+            </div>
+
+            <button id="logoutBtn" class="logout-btn">↪ Logout</button>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <p class="eyebrow">TECHNICIAN PORTAL</p>
+                <h1 id="welcomeTitle">Welcome, Technician! 👋</h1>
+                <p class="muted">Manage your classroom maintenance work.</p>
+            </div>
+
+            <div class="profile-chip">
+                <div class="avatar" id="userAvatar">T</div>
+                <div>
+                    <strong id="userName">Technician</strong>
+                    <small>Technician</small>
+                </div>
+            </div>
+        </header>
+
+        <section id="overview">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Work overview</h2>
+                    <p class="muted">Your current maintenance activity.</p>
+                </div>
+
+                <span class="date-tag" id="todayDate"></span>
+            </div>
+
+            <div class="stats-grid">
+
+                <article class="stat-card orange">
+                    <span class="stat-icon">📋</span>
+                    <p>Total Work Orders</p>
+                    <h2 id="totalCount">0</h2>
+                    <small>All classroom reports</small>
+                </article>
+
+                <article class="stat-card blue">
+                    <span class="stat-icon">⏳</span>
+                    <p>Pending</p>
+                    <h2 id="pendingCount">0</h2>
+                    <small>Awaiting work</small>
+                </article>
+
+                <article class="stat-card purple">
+                    <span class="stat-icon">🔧</span>
+                    <p>In Progress</p>
+                    <h2 id="progressCount">0</h2>
+                    <small>Currently working</small>
+                </article>
+
+                <article class="stat-card green">
+                    <span class="stat-icon">✅</span>
+                    <p>Completed</p>
+                    <h2 id="resolvedCount">0</h2>
+                    <small>Completed work</small>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="work-orders" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Maintenance work orders</h2>
+                    <p class="muted">View classroom issues and update their progress.</p>
+                </div>
+            </div>
+
+            <div class="issue-form">
+
+                <div class="form-group">
+                    <label for="statusFilter">Filter by status</label>
+
+                    <select id="statusFilter">
+                        <option value="All">All Work Orders</option>
+                        <option value="Pending">Pending</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Resolved">Resolved</option>
+                    </select>
+                </div>
+
+                <div id="workOrdersList">
+
+                    <div class="empty-state">
+                        <span>🧰</span>
+                        <h3>No work orders yet</h3>
+                        <p>New classroom reports will appear here.</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            Keeping classrooms operational. <strong>campusflow.</strong>
+        </footer>
+
+    </main>
+</div>
+
+<script src="technician.js"></script>
+</body>
+</html>
